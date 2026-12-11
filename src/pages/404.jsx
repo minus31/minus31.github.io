@@ -1,11 +1,13 @@
 import * as React from "react"
-import Layout from "@lekoarts/gatsby-theme-minimal-blog/src/components/layout"
+import { Link } from "gatsby"
+import SiteLayout, { Arrow } from "../components/site-layout"
 
-const NotFound = () => (
-  <Layout>
-    <h1>404 - Page Not Found</h1>
-    <p>Unfortunately we couldn't find what you were looking for :(</p>
-  </Layout>
-)
-
-export default NotFound
+export default function NotFound() {
+  return (
+    <SiteLayout pageTitle="Page not found · Hyunkyu Kim" description="This page could not be found." path="/404/" pageClass="official-simple">
+      <h1>Page not found</h1>
+      <p>The page you’re looking for may have moved.</p>
+      <Link to="/">Return home <Arrow /></Link>
+    </SiteLayout>
+  )
+}

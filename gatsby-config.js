@@ -7,14 +7,14 @@ module.exports = {
     // You can overwrite values here that are used for the SEO component
     // You can also add new values here to query them like usual
     // See all options: https://github.com/LekoArts/gatsby-themes/blob/main/themes/gatsby-theme-minimal-blog/gatsby-config.js
-    siteTitle: `a blog`,
-    siteTitleAlt: `a blog - Gatsby Theme`,
-    siteHeadline: `a blog - Gatsby Theme from @lekoarts`,
+    siteTitle: `Hyunkyu Kim`,
+    siteTitleAlt: `Hyunkyu Kim | Research, entrepreneurship, and art`,
+    siteHeadline: `Hyunkyu Kim · AI Researcher`,
     siteUrl: `https://minus31.github.io`,
-    siteDescription: `Typography driven, feature-rich blogging theme with minimal aesthetics. Includes tags/categories support and extensive features for code blocks such as live preview, line numbers, and line highlighting.`,
+    siteDescription: `Hyunkyu Kim is an AI researcher at KakaoBank working on reliable AI, and the CTO of DRFT AI.`,
     siteLanguage: `en`,
     siteImage: `/banner.jpg`,
-    author: `@Conor.Kim`,
+    author: `Hyunkyu Kim`,
   },
   plugins: [
     {
@@ -27,8 +27,8 @@ module.exports = {
             slug: `/blog`,
           },
           {
-            title: `About`,
-            slug: `/about`,
+            title: `CV`,
+            slug: `/cv/`,
           },
         ],
         externalLinks: [
@@ -62,11 +62,11 @@ module.exports = {
     {
       resolve: `gatsby-plugin-manifest`,
       options: {
-        name: `a blog - @lekoarts/gatsby-theme-minimal-blog`,
-        short_name: `a-blog`,
-        description: `Typography driven, feature-rich blogging theme with minimal aesthetics. Includes tags/categories support and extensive features for code blocks such as live preview, line numbers, and code highlighting.`,
+        name: `Hyunkyu Kim`,
+        short_name: `Hyunkyu Kim`,
+        description: `Research, entrepreneurship, and art.`,
         start_url: `/`,
-        background_color: `#fff`,
+        background_color: `#101c1c`,
         // This will impact how browsers show your PWA/website
         // https://css-tricks.com/meta-theme-color-and-trickery/
         // theme_color: `#6B46C1`,
@@ -129,7 +129,7 @@ module.exports = {
               }
             `,
             output: `rss.xml`,
-            title: `a blog - @lekoarts/gatsby-theme-minimal-blog`,
+            title: `Hyunkyu Kim · Blog`,
           },
         ],
       },
