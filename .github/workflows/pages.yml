@@ -19,7 +19,8 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
-          node-version: "22"
+          # Keep this on Node 18 until the legacy Gatsby native dependencies are upgraded.
+          node-version: "18"
           cache: npm
       - name: Install dependencies
         run: npm ci --legacy-peer-deps
