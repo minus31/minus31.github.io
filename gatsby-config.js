@@ -28,7 +28,7 @@ module.exports = {
           },
           {
             title: `CV`,
-            slug: `/cv/`,
+            slug: `/about/`,
           },
         ],
         externalLinks: [
@@ -66,7 +66,7 @@ module.exports = {
         short_name: `Hyunkyu Kim`,
         description: `Research, entrepreneurship, and art.`,
         start_url: `/`,
-        background_color: `#101c1c`,
+        background_color: `#fefdfa`,
         // This will impact how browsers show your PWA/website
         // https://css-tricks.com/meta-theme-color-and-trickery/
         // theme_color: `#6B46C1`,

@@ -28,7 +28,7 @@ function Timeline({ entries }) {
 
 export default function CV() {
   return (
-    <SiteLayout pageTitle={`Curriculum vitae · ${name}`} description="Academic CV, publications, and research experience of Hyunkyu Kim." path="/cv/" pageClass="official-cv">
+    <SiteLayout pageTitle={`Curriculum vitae · ${name}`} description="Academic CV, publications, and research experience of Hyunkyu Kim." path="/about/" pageClass="official-cv">
       <div className="official-cv-heading">
         <div>
           <p className="official-eyebrow">Curriculum vitae</p>
